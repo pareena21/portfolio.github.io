@@ -5,3 +5,12 @@
 .project-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
 .project-actions .project-link{margin-top:0}
 .project-actions .secondary-link{color:#52627a}
+
+/* Canva project preview cards */
+.visual-canva-one{background:linear-gradient(135deg,#e7efff,#c5d8fb)}
+.visual-canva-two{background:linear-gradient(135deg,#f5e9f5,#e1d2f1)}
+.visual-canva-three{background:linear-gradient(135deg,#e7f2ee,#c9e4dc)}
+.canva-preview{width:66%;height:145px;border-radius:12px;background:#ffffffd9;box-shadow:0 12px 28px #244d7b18;display:flex;flex-direction:column;align-items:center;justify-content:center;position:relative;overflow:hidden}
+.canva-preview span{font-size:38px;color:#477bd4;line-height:1}
+.canva-preview small{font:9px Inter,sans-serif;letter-spacing:2px;color:#71839c;margin-top:9px}
+.canva-preview b{font:700 10px Inter,sans-serif;letter-spacing:3px;color:#536b8d;margin-top:13px}
