@@ -14,3 +14,54 @@
 .canva-preview span{font-size:38px;color:#477bd4;line-height:1}
 .canva-preview small{font:9px Inter,sans-serif;letter-spacing:2px;color:#71839c;margin-top:9px}
 .canva-preview b{font:700 10px Inter,sans-serif;letter-spacing:3px;color:#536b8d;margin-top:13px}
+
+/* Pareena's pastel-blue profile theme */
+body{background:#f4faff;color:#20354f}
+.topbar{background:rgba(246,251,255,.92);border-bottom-color:#dcecf8}
+.brand{color:#477eae}
+.brand span,.hero h1 span,.section-heading h2 span,.contact h2 span{color:#8ac7e8}
+.topbar nav a:hover,.detail-row a:hover{color:#69a9d2}
+.nav-cta{background:#e5f4ff;color:#477eae}
+.hero{background:radial-gradient(circle at 80% 25%,#dff3ff 0,transparent 34%),linear-gradient(130deg,#fbfeff,#edf8ff)}
+.pulse{background:#8ac7e8;box-shadow:0 0 0 5px #e3f5ff}
+.hero h2 em{color:#6aaed4}
+.primary{background:#80bde2;color:#173c5d;box-shadow:0 10px 22px #80bde230}
+.secondary{border-color:#d4e9f6;color:#527b9d}
+.orbit{border-color:#c8e6f6}
+.glass-card{background:linear-gradient(145deg,#a8d9f2,#6daed8);box-shadow:0 30px 65px #6aaed83b}
+.dot-blue{background:#d5f2ff}
+.big-symbol span{color:#e0f7ff}
+.float-chip{color:#527b9d}
+.section-label,.eyebrow,.project-type{color:#6ca6ca}
+.about-note{background:#e6f5ff}
+.quote-mark{color:#91cbe9}
+.about-note p{color:#426b8c}
+.about-note span{color:#7baac8}
+.detail-row{border-bottom-color:#dcecf6}
+.skills{background:#fafdff}
+.skill-card{border-color:#e0eff8;background:#fff}
+.skill-icon{background:#e8f6ff;color:#6caed5}
+.projects{background:#f2f9ff}
+.filter{border-color:#d8eaf5;color:#6486a3}
+.filter.active{background:#91c9e8;color:#234b69;border-color:#91c9e8}
+.project-card{border-color:#deedf7}
+.project-link{color:#6aa8d1}
+.tags span{background:#eaf6ff;color:#668eae}
+.all-github a,.contact-links a{color:#5d9fc8;background:#e7f5ff}
+.contact{background:#cdeafa;color:#254665}
+.contact .section-label{color:#5e9ec7}
+.contact h2 span{color:#5e9ec7}
+.contact p{color:#4e7798}
+.contact-links a{background:#eff9ff;color:#4e87ad;border-color:#d3eaf7}
+footer{background:#e0f2fc;color:#5d86a5}
+footer .brand{color:#477eae}
+.profile-panel{display:flex;flex-direction:column;gap:18px}
+.profile-photo{display:block;width:100%;max-width:340px;aspect-ratio:3/4;object-fit:cover;object-position:center 20%;border-radius:18px;border:6px solid #fff;box-shadow:0 16px 35px #6caed525;margin:0 auto}
+.profile-caption{text-align:center;background:#f0f9ff;border:1px solid #dceffa;border-radius:12px;padding:18px}
+.profile-caption h3{margin:8px 0 3px;font-size:20px;color:#345b7b}
+.profile-caption p{margin:0;color:#6e9cbb;font-size:13px}
+.profile-kicker{font:600 9px Inter;letter-spacing:2px;color:#80b8d8}
+.profile-panel .about-note{min-height:auto;padding:25px 28px}
+.profile-panel .about-note p{font-size:16px}
+.about-details .detail-row b{max-width:70%;overflow-wrap:anywhere}
+@media(max-width:800px){.profile-photo{max-width:290px}.about-details .detail-row{align-items:flex-start}.about-details .detail-row b{max-width:68%}}
