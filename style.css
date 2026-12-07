@@ -65,3 +65,16 @@ footer .brand{color:#477eae}
 .profile-panel .about-note p{font-size:16px}
 .about-details .detail-row b{max-width:70%;overflow-wrap:anywhere}
 @media(max-width:800px){.profile-photo{max-width:175px}.about-details .detail-row{align-items:flex-start}.about-details .detail-row b{max-width:68%}}
+
+/* Compact profile portrait: deliberately small */
+.profile-panel img.profile-photo{
+  width: 96px !important;
+  max-width: 96px !important;
+  height: 128px !important;
+  min-width: 96px !important;
+  aspect-ratio: auto !important;
+  object-fit: cover !important;
+  object-position: center 20% !important;
+  border-radius: 14px !important;
+  margin: 0 auto !important;
+}
