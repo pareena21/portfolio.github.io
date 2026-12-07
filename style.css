@@ -56,7 +56,7 @@ body{background:#f4faff;color:#20354f}
 footer{background:#e0f2fc;color:#5d86a5}
 footer .brand{color:#477eae}
 .profile-panel{display:flex;flex-direction:column;gap:18px}
-.profile-photo{display:block;width:100%;max-width:340px;aspect-ratio:3/4;object-fit:cover;object-position:center 20%;border-radius:18px;border:6px solid #fff;box-shadow:0 16px 35px #6caed525;margin:0 auto}
+.profile-photo{display:block;width:100%;max-width:220px;aspect-ratio:3/4;object-fit:cover;object-position:center 20%;border-radius:16px;border:4px solid #fff;box-shadow:0 12px 28px #6caed525;margin:0 auto}
 .profile-caption{text-align:center;background:#f0f9ff;border:1px solid #dceffa;border-radius:12px;padding:18px}
 .profile-caption h3{margin:8px 0 3px;font-size:20px;color:#345b7b}
 .profile-caption p{margin:0;color:#6e9cbb;font-size:13px}
@@ -64,4 +64,4 @@ footer .brand{color:#477eae}
 .profile-panel .about-note{min-height:auto;padding:25px 28px}
 .profile-panel .about-note p{font-size:16px}
 .about-details .detail-row b{max-width:70%;overflow-wrap:anywhere}
-@media(max-width:800px){.profile-photo{max-width:290px}.about-details .detail-row{align-items:flex-start}.about-details .detail-row b{max-width:68%}}
+@media(max-width:800px){.profile-photo{max-width:175px}.about-details .detail-row{align-items:flex-start}.about-details .detail-row b{max-width:68%}}
